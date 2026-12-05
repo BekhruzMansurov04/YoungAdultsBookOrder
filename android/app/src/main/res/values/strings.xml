@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Young-Adults-Books</string>
+    <string name="title_activity_main">Young-Adults-Books</string>
+    <string name="package_name">youngadults.example.com</string>
+    <string name="custom_url_scheme">youngadults.example.com</string>
+</resources>
